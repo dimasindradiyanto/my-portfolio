@@ -7,8 +7,8 @@
 $name       = "Dimas";
 $role       = "Web Developer";
 $location   = "Jakarta, Indonesia";
-$email      = "hello@yourdomain.com";
-$whatsapp   = "6281234567890";
+$email      = "dimasindra1316@gmail.com";
+$whatsapp   = "6282111415851";
 
 $about = "Saya seorang Web Developer yang memiliki ketertarikan dalam membangun website modern, responsif, dan fungsional. Saya senang mengubah ide menjadi pengalaman digital melalui kombinasi desain, teknologi, dan kreativitas.";
 
